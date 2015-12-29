@@ -1,5 +1,5 @@
 Welcome to the MoonDocks wiki!
 
-- What is MoonDocks?
-- How to play
-- Game Mechanics
+1. What is MoonDocks?
+2. How to play
+3. Game Mechanics
