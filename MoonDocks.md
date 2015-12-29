@@ -1,5 +1,5 @@
-# Welcome to the MoonDocks wiki!
+Welcome to the MoonDocks wiki!
 
-### Mechanics
+### [Mechanics]()
 ### Gameplay
 ### Engine
